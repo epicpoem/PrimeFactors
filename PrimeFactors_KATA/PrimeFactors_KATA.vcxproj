@@ -141,9 +141,11 @@
   <ItemGroup>
     <ClCompile Include="main.cpp" />
     <ClCompile Include="prime-factors.cpp" />
+    <ClCompile Include="prime-factors_claude.cpp" />
     <ClCompile Include="prime-factors_test.cpp">
       <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='Debug|x64'"> %(AdditionalOptions)</AdditionalOptions>
     </ClCompile>
+    <ClCompile Include="prime-factors_test_claude.cpp" />
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />
